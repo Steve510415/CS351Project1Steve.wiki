@@ -1,1 +1,1 @@
-Here it the link to the home websitehttp://csweb01.csueastbay.edu/~fx5289/Home.html
+Here it the link to the home website http://csweb01.csueastbay.edu/~fx5289/Home.html 
