@@ -1,1 +1,3 @@
 Here it the link to the home website http://csweb01.csueastbay.edu/~fx5289/Home.html 
+
+All of the css that was done by me is the one that is used to format the pictures in the right position. Also the one that is used in the div tags to move things to a specific location.The HTML that was not by me is all of the div tags that contain lists and buttons in the middle of the page. This is things such as the descriptions of the items, title of the items, price, of the items, etc. The javascript that I created was the one that is used in the log in validator. The rest of it is either from bootstrap that I got from W3forschools or a youtube tutorial.
