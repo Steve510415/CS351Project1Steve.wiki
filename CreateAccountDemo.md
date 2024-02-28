@@ -1,0 +1,1 @@
+Here is the demo video of the account creator validator working
